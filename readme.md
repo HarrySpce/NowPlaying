@@ -6,7 +6,7 @@ had to make a new repo for this as i hardcoded some api keys in the prev one ðŸ˜
 
 #### background cycles through colours pulled from the album cover, stops changing if song is paused
 
-live at [np.harry.report](https://np.harry.report) (logging in won't work as spotify apps are private and only allow for [5 extra users](https://developer.spotify.com/documentation/web-api/concepts/quota-modes))
+live at [np.harry.report](https://np.harry.report) (logging in won't work as spotify apps are private and only allow for [5 extra users]([https://developer.spotify.com/documentation/web-api/concepts/quota-modes](https://developer.spotify.com/personal/documentation/web-api/concepts/access-tiers#:~:text=The%20app%20owner%20and%20up%20to%20five%20other%20Spotify%20users%20you%20add%20in%20User%20Management.)))
 
 ![preview](public/icons/preview.png)
 
